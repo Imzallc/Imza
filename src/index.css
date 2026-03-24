@@ -1,0 +1,677 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+/* @import url("https://fonts.googleapis.com/css2?family=Red+Rose:wght@300..700&display=swap"); */
+
+@import "tailwindcss";
+
+@font-face {
+  font-family: "ivymodebold";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_bold.woff2") format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_bold.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ivymodebold_italic";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_bold_italic.woff2")
+      format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_bold_italic.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ivymodeitalic";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_italic.woff2") format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_italic.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ivymodelight";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_light.woff2") format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_light.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ivymodelight_italic";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_light_italic.woff2")
+      format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_light_italic.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ivymoderegular";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_regular.woff2") format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ivymodesemibold";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_semibold.woff2") format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_semibold.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ivymodesemibold_italic";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_semibold_italic.woff2")
+      format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_semibold_italic.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ivymodethin";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_thin.woff2") format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_thin.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ivymodethin_italic";
+  src:
+    url("../src/assets/fonts/fonnts.com-ivymode_thin_italic.woff2")
+      format("woff2"),
+    url("../src/assets/fonts/fonnts.com-ivymode_thin_italic.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --color-primary: #152464;
+  --color-secondary: #9333ea;
+  --color-primarygray: #4a4a4a;
+  --font-base: "Inter", sans-serif;
+
+  --font-secondary: "ivymoderegular";
+  /* --font-secondary: 'Red Rose', serif; */
+
+  --breakpoint-xl2: 1281px;
+}
+
+.inter-font {
+  font-family: var(--font-base);
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.red-rose-font {
+  font-family: "Red Rose", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-secondary);
+}
+
+body {
+  font-family: var(--font-base);
+  overflow-x: hidden;
+  font-weight: 400;
+}
+
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+button {
+  @apply cursor-pointer;
+}
+.btn {
+  @apply px-4 py-2 rounded-lg font-semibold text-white bg-primary;
+}
+/* You can still use @layer if you want */
+@layer utilities {
+  .btn {
+    @apply px-4 py-2 rounded-lg font-semibold text-white bg-primary;
+  }
+}
+
+.btn1 {
+  @apply bg-white text-primary px-3  md:px-6 py-3 md:py-4 text-sm tracking-widest uppercase hover:bg-gray-200 transition font-semibold cursor-pointer;
+}
+.btn1:hover {
+  @apply bg-primary text-white transition duration-300;
+}
+
+.btn2 {
+  @apply bg-primary text-white relative px-6 py-4 text-sm tracking-widest uppercase hover:bg-black transition font-semibold cursor-pointer;
+}
+
+.btn3 {
+  @apply bg-transparent text-black border-2 border-black relative px-6 py-4 text-sm tracking-widest uppercase  font-semibold cursor-pointer;
+}
+.btn3:hover {
+  @apply bg-primary text-white transition duration-300 border-primary;
+}
+
+.btn2::before {
+  @apply absolute content-[''] left-1/2 bottom-0 h-full bg-amber-50 w-full opacity-5
+         -translate-x-1/2
+         scale-x-0
+         origin-center
+         transition-transform duration-300 ease-out;
+}
+
+.btn2:hover::before {
+  @apply scale-x-100 opacity-5;
+}
+
+.customselect {
+  @apply border-r border-gray-200 pr-3;
+}
+.customselect > div > button + ul {
+  @apply min-w-[180px] min-h-[250px] text-sm! font-normal! border-gray-200 rounded-xl;
+}
+.customselect > div > button {
+  @apply p-0 border-none;
+}
+.customselect > div > button > span {
+  @apply pl-0;
+}
+.customselect > div > button > span > span + span {
+  @apply hidden;
+}
+
+/* When slide changes */
+.black-transition .black-overlay {
+  opacity: 1;
+}
+.header {
+  @apply top-0 pt-0 md:py-2 left-0 w-full transition-all duration-[0.8s]  z-50;
+}
+.header .mainlogo {
+  @apply w-16 inline-block;
+}
+.header .topnav {
+  @apply items-center gap-8 ml-auto;
+}
+.header .topnav a {
+  @apply text-sm uppercase tracking-widest text-white hover:text-white font-medium transition-colors relative;
+}
+.header .topnav a::after {
+  @apply absolute content-[''] left-1/2 -bottom-1 h-0.5 w-full
+         bg-current
+         -translate-x-1/2
+         scale-x-0
+         origin-center
+         transition-transform duration-300 ease-out;
+}
+
+.header .topnav a:hover::after {
+  @apply scale-x-100;
+}
+.hero-image {
+  transform: scale(1.15) translateY(0);
+  transition: transform 4s ease-out;
+}
+
+.swiper-slide-active .hero-image {
+  transform: scale(1) translateY(-10px);
+}
+
+.slidecontent {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 2s ease;
+}
+
+/* active slide */
+.swiper-slide-active .slidecontent {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reviewslide {
+  /* transform: translateY(40px) !important; */
+  transition: all 0.8s ease !important;
+}
+/* 
+.reviewslide .starIcon {
+  @apply text-[#FFDB02];
+} */
+
+.swiper-slide-active .reviewslide {
+  opacity: 1 !important;
+  transition: all 2s ease !important;
+  transform: translateY(0) !important;
+}
+.swiper-slide-next .reviewslide {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+.swiper-slide-prev .reviewslide {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+.herosection .swiper-pagination {
+  @apply w-[108px] md:right-12 left-4 md:left-auto bottom-20 md:bottom-7;
+}
+.hero-swiper .swiper-slide {
+  transition-timing-function: ease-in-out;
+}
+.herosection .slidecontent h1 {
+  @apply text-white text-4xl md:text-[66px] lg:text-6xl leading-tight  mb-3 whitespace-pre-line;
+}
+.herosection .slidecontent p {
+  @apply text-white/80 max-w-lg text-sm md:text-base mb-9;
+}
+.herosection .swiper-pagination .swiper-pagination-bullet {
+  @apply bg-white;
+}
+.herosection
+  .swiper-pagination
+  .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  @apply bg-white w-11 rounded-lg;
+}
+
+@keyframes scrollDown {
+  0% {
+    transform: translate(-50%, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, 24px);
+    opacity: 0;
+  }
+}
+
+.animate-scroll-down {
+  animation: scrollDown 1.5s ease-in-out infinite;
+}
+
+.outcommitment {
+  @apply py-12 md:py-32 px-6 xl:px-16 mx-auto;
+}
+
+h2.subheading {
+  @apply text-3xl md:text-[40px] text-black font-semibold tracking-normal leading-tight;
+}
+.outcommitment p {
+  @apply text-base md:text-[22px] text-primarygray leading-relaxed font-light;
+}
+.currentopenings {
+  @apply py-12 md:py-32 px-6 xl:px-16 mx-auto;
+}
+.currentopenings p {
+  @apply text-base md:text-[22px] text-primarygray leading-relaxed font-light;
+}
+
+.propertysection {
+  @apply py-12 lg:py-[116px] bg-[#F9F9F9];
+}
+.group:hover img.object-cover {
+  @apply scale-105 transition-transform duration-300 ease-in-out;
+}
+.group:hover .team-slide-active {
+  @apply scale-105 transition-transform duration-300 ease-in-out;
+}
+
+.topdeveloper {
+  @apply py-12 lg:py-[90px] px-3 md:px-12;
+}
+.topdeveloper .centerbox {
+  box-shadow: 0px 0px 24px 0px #c4c4c440;
+}
+
+.productslider .swiper-button-prev {
+  @apply w-9 h-9 rounded-full bg-white  text-gray-800 flex items-center justify-center shadow-lg absolute top-1/2 -translate-y-1/2 left-3 cursor-pointer z-10
+ [&>svg]:w-2.5 [&>svg]:h-auto;
+}
+.productslider .swiper-button-next {
+  @apply w-9 h-9 rounded-full bg-white text-gray-800 flex items-center justify-center shadow-lg absolute top-1/2 -translate-y-1/2 right-3 cursor-pointer z-10
+  [&>svg]:w-2.5 [&>svg]:h-auto;
+}
+
+.flag-only-select
+  .ReactFlagsSelect-module_selectBtn__19wW7[aria-expanded="true"]::after {
+  display: none;
+}
+
+.flag-only-select button {
+  @apply border-0 p-0 w-12;
+}
+.flag-only-select ul {
+  @apply overflow-x-hidden;
+}
+.flag-only-select ul li {
+  padding: 0;
+  text-align: center;
+}
+.flag-only-select button span {
+  @apply px-0;
+}
+
+.flag-only-select
+  .ReactFlagsSelect-module_selectBtn__19wW7[aria-expanded="true"]::before {
+  transform: rotate(180deg);
+}
+.flag-only-select .ReactFlagsSelect-module_selectBtn__19wW7::after {
+  display: none;
+}
+
+.flag-only-select .ReactFlagsSelect-module_selectBtn__19wW7::before {
+  content: "";
+  background-image: url("data:image/svg+xml, %3Csvg width='13' height='7' viewBox='0 0 13 7' fill='none' xmlns='http://www.w3.org/2000/svg' %3E%3Cpath d='M0.850098 0.850098L5.30726 5.75297C5.72237 6.2096 6.44049 6.2096 6.8556 5.75297L11.3128 0.850098' stroke='currentColor' strokeWidth='1.7' strokeLinecap='round' /%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center center;
+  position: absolute;
+
+  right: 10px;
+  width: 10px;
+  height: 10px;
+  color: #555;
+  pointer-events: none;
+}
+
+.propertysection h2 {
+  @apply text-center;
+}
+.reviewsection {
+  @apply py-12 lg:py-[116px] bg-white px-6 xl:px-16;
+}
+.reviewsection h2 {
+  @apply text-center;
+}
+
+.mySwiper1 .swiper-pagination-bullet {
+  @apply bg-gray-200 opacity-100;
+}
+.mySwiper1 .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  @apply bg-gray-700;
+}
+
+.custom-input {
+  @apply w-full bg-white border border-slate-200 rounded-lg py-3 pl-10 pr-4 text-[#878787] placeholder-[#878787] font-medium  transition-all hover:shadow-none
+  focus:border-primary focus:outline-none focus:ring-0;
+}
+.custom-select {
+  @apply w-full bg-white border border-slate-200 rounded-lg py-3 pl-10 pr-4 text-[#878787] placeholder-[#878787] font-medium  transition-all hover:shadow-none
+  focus:border-primary focus:outline-none focus:ring-0;
+
+  background-position: center right 10px;
+  background-repeat: no-repeat;
+
+  background-image: url("data:image/svg+xml, %3Csvg width='13' height='7' viewBox='0 0 13 7' fill='none' xmlns='http://www.w3.org/2000/svg' %3E%3Cpath d='M0.850098 0.850098L5.30726 5.75297C5.72237 6.2096 6.44049 6.2096 6.8556 5.75297L11.3128 0.850098' stroke='currentColor' stroke-width='1.7' stroke-linecap='round' /%3E%3C/svg%3E");
+}
+
+.services_section {
+  @apply py-16 lg:py-[116px];
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+.lifeatimza {
+  @apply py-12 md:py-32 px-6 xl:px-16 mx-auto bg-gray-50;
+}
+
+.lifeatimza p {
+  @apply text-base md:text-[22px] text-primarygray leading-relaxed font-light;
+}
+
+@keyframes slideInLeft {
+  0% {
+    transform: translateX(-100%) scale(1.2);
+    opacity: 0.9;
+  }
+
+  65% {
+    transform: translateX(0) scale(1.1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.slide-in-left {
+  animation: slideInLeft 2.5s ease-in-out forwards;
+}
+
+.slide-out-right {
+  animation: slideOutRight 1.5s ease-in-out forwards;
+}
+
+@keyframes slowPan {
+  0% {
+    transform: scale(1) translateY(0);
+  }
+  50% {
+    transform: scale(1.05) translateY(-6px);
+  }
+  100% {
+    transform: scale(1) translateY(0);
+  }
+}
+
+.gallery-animate {
+  animation: slowPan 12s ease-in-out infinite;
+}
+
+/* Team Slider Styles */
+.teamSlider {
+  @apply pb-14 pt-12;
+}
+
+.marqueeSlider .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+.teamSlider .swiper-slide {
+  @apply transition-all duration-500 ease-out shadow-sm! rounded-2xl;
+  /* transform: translateY(0) scale(0.9); */
+}
+.teamSlider .swiper-slide {
+}
+.teamSlider .swiper-slide {
+}
+.teamSlider .swiper-slide:hover {
+}
+.teamSlider .swiper-slide-shadow-coverflow {
+  @apply rounded-2xl;
+}
+.teamSlider .swiper-pagination {
+  @apply -bottom-1;
+}
+.teamSlider .swiper-pagination-bullet {
+  @apply w-2 h-2 rounded-full cursor-pointer;
+}
+.teamSlider .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  @apply bg-primary w-6 rounded-xl;
+}
+/* .teamSlider .swiper-slide-active {
+  @apply shadow-none!;
+  transform: translateY(-40px) scale(1);
+  opacity: 1;
+} */
+/* .team-slide-active {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2) !important;
+} */
+.text_editor,
+.text_editor p,
+.text_editor span,
+.text_editor li,
+.text_editor h1,
+.text_editor h2,
+.text_editor h3,
+.text_editor h4,
+.text_editor h5,
+.text_editor h6 {
+  font-family: var(--font-base) !important;
+}
+
+.text_editor em {
+  word-break: break-all;
+}
+.text_editor h1 {
+  @apply text-3xl  font-semibold! text-black mb-3 tracking-wide;
+}
+.text_editor strong {
+  @apply font-semibold!;
+}
+.text_editor h2 {
+  @apply text-2xl  font-semibold! text-black mb-3 tracking-wide;
+}
+.text_editor h3 {
+  @apply text-xl  font-semibold! text-black mb-3 tracking-wide;
+}
+.text_editor h4 {
+  @apply text-lg  font-semibold! text-black mb-3 tracking-wide;
+}
+.text_editor h5 {
+  @apply text-base  font-semibold! text-black mb-3 tracking-wide;
+}
+.text_editor h6 {
+  @apply text-sm  font-semibold! text-black mb-3 tracking-wide;
+}
+.text_editor p {
+  @apply text-base text-primarygray mb-2 tracking-wide;
+}
+.text_editor ul {
+  @apply space-y-1 text-base text-primarygray list-disc pl-4 mb-3;
+}
+.text_editor ol {
+  @apply space-y-1 text-base text-primarygray list-decimal pl-4 mb-3;
+}
+/* Team Slider Navigation */
+
+.teamSlider .swiper-pagination {
+  @apply bottom-[10px];
+}
+.teamSlider .swiper-button-prev {
+  @apply w-9 h-9 rounded-full bg-white  text-gray-800 flex items-center justify-center shadow-lg absolute top-1/2 -translate-y-1/2 left-3 cursor-pointer z-10
+ [&>svg]:w-2.5 [&>svg]:h-auto;
+}
+.teamSlider .swiper-button-next {
+  @apply w-9 h-9 rounded-full bg-white text-gray-800 flex items-center justify-center shadow-lg absolute top-1/2 -translate-y-1/2 right-3 cursor-pointer z-10
+  [&>svg]:w-2.5 [&>svg]:h-auto;
+}
+
+.teamSlider .swiper-button-prev:hover,
+.teamSlider .swiper-button-next:hover {
+  @apply bg-primary;
+  color: white;
+  transform: scale(1.1);
+}
+
+.teamSlider .swiper-button-prev::after,
+.teamSlider .swiper-button-next::after {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.contentarea {
+  @apply py-12 lg:py-[116px] px-6 xl:px-16;
+}
+.contentarea p {
+  @apply text-base md:text-[22px] text-primarygray leading-relaxed font-light;
+}
+.contentarea ul li {
+  @apply text-base md:text-[22px] text-primarygray leading-relaxed font-light pl-5 relative;
+}
+
+.contentarea ul li::before {
+  content: "\2022";
+  position: absolute;
+  left: 0;
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 90%;
+  }
+
+  .herosection {
+    background-position: center right !important;
+  }
+
+  .contact-page .herosection {
+    background-position: center center !important;
+  }
+}
+
+/* Toast Notification Animation */
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.3s ease-out;
+}
+
+/* Fix AOS hidden states on mobile when disabled */
+@media screen and (max-width: 768px) {
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

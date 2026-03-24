@@ -1,0 +1,1 @@
+id, title, types, address, price, image, created_at, updated_at, description, starting_price, handover_date, total_area, property_type, location_name, map_lat, map_lng, gallery_images, key_highlights, brochure_url
